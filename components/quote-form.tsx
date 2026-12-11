@@ -37,8 +37,8 @@ export function QuoteForm() {
     <section id="cotizar" className="furrows scroll-mt-16 py-20 text-ink-foreground md:py-28">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 md:grid-cols-5">
         <div className="flex flex-col gap-6 md:col-span-2">
-          <p className="font-heading text-sm font-extrabold uppercase tracking-[0.2em] text-accent">Cotizá sin vueltas</p>
-          <h2 className="font-heading text-4xl font-black uppercase leading-none tracking-tight text-balance md:text-5xl">
+          <p className="font-heading text-sm font-semibold text-accent">Cotizá sin vueltas</p>
+          <h2 className="font-heading text-4xl font-bold leading-tight tracking-tight text-balance md:text-5xl">
             Contanos qué necesitás
           </h2>
           <p className="leading-relaxed text-ink-foreground/80 text-pretty">
@@ -73,14 +73,14 @@ export function QuoteForm() {
           {state.status === 'success' ? (
             <div className="flex flex-col items-start gap-4" role="status" aria-live="polite">
               <CheckCircle2 className="size-10 text-accent" aria-hidden />
-              <h3 className="font-heading text-2xl font-extrabold uppercase text-primary">Consulta recibida</h3>
+              <h3 className="font-heading text-2xl font-semibold text-primary">Consulta recibida</h3>
               <p className="leading-relaxed text-muted-foreground">{state.message}</p>
               {state.whatsappUrl && (
                 <a
                   href={state.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 font-heading text-sm font-extrabold uppercase tracking-wide text-primary-foreground"
+                  className="inline-flex items-center gap-2 chamfer bg-primary px-5 py-3 font-heading text-sm font-semibold text-primary-foreground"
                 >
                   <MessageCircle className="size-5" aria-hidden />
                   ¿Apurado? Seguí por WhatsApp
@@ -226,7 +226,7 @@ export function QuoteForm() {
               <button
                 type="submit"
                 disabled={pending}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-6 py-4 font-heading text-base font-extrabold uppercase tracking-wide text-accent-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
+                className="inline-flex items-center justify-center gap-2 chamfer bg-accent px-6 py-4 font-heading text-base font-semibold text-accent-foreground transition-colors hover:bg-[#a90d26] disabled:opacity-60"
               >
                 {pending && <Loader2 className="size-5 animate-spin" aria-hidden />}
                 {pending ? 'Enviando...' : 'Enviar consulta'}

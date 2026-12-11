@@ -29,8 +29,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
-  --font-heading: var(--font-archivo), ui-sans-serif, system-ui;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui;
+  --font-heading: var(--font-saira), ui-sans-serif, system-ui;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -66,6 +66,17 @@
   body {
     @apply bg-background text-foreground font-sans;
   }
+}
+
+/* Esquinas cortadas a 45°, tomadas del isotipo PF */
+.chamfer {
+  --c: 10px;
+  clip-path: polygon(var(--c) 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%, 0 var(--c));
+}
+.chamfer:focus-visible {
+  clip-path: none;
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
 }
 
 /* Textura de surcos de campo para los fondos oscuros */

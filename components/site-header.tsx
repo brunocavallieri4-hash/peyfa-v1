@@ -27,7 +27,7 @@ export function SiteHeader() {
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="font-heading text-sm font-semibold uppercase tracking-wide text-ink-foreground/80 transition-colors hover:text-ink-foreground"
+                  className="font-heading text-sm font-semibold text-ink-foreground/80 transition-colors hover:text-ink-foreground"
                 >
                   {item.label}
                 </a>
@@ -39,7 +39,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <a
             href="#cotizar"
-            className="rounded-md bg-accent px-4 py-2 font-heading text-sm font-extrabold uppercase tracking-wide text-accent-foreground transition-opacity hover:opacity-90"
+            className="chamfer bg-accent px-4 py-2 font-heading text-sm font-semibold text-accent-foreground transition-colors hover:bg-[#a90d26]"
           >
             Cotizar
           </a>
@@ -64,7 +64,7 @@ export function SiteHeader() {
                 <a
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="block py-3 font-heading text-base font-semibold uppercase tracking-wide"
+                  className="block py-3 font-heading text-base font-semibold"
                 >
                   {item.label}
                 </a>

@@ -24,7 +24,7 @@ export function Services() {
       <div className="mx-auto flex max-w-6xl flex-col gap-12 px-4">
         <h2
           id="servicios-titulo"
-          className="max-w-2xl font-heading text-4xl font-black uppercase leading-none tracking-tight text-balance md:text-5xl"
+          className="max-w-2xl font-heading text-4xl font-bold leading-tight tracking-tight text-balance md:text-5xl"
         >
           Te acompañamos <span className="text-accent">de punta a punta</span>
         </h2>
@@ -32,7 +32,7 @@ export function Services() {
           {SERVICES.map(({ icon: Icon, title, text }) => (
             <li key={title} className="flex flex-col gap-4 bg-ink p-8">
               <Icon className="size-8 text-accent" aria-hidden />
-              <h3 className="font-heading text-2xl font-extrabold uppercase">{title}</h3>
+              <h3 className="font-heading text-2xl font-semibold">{title}</h3>
               <p className="leading-relaxed text-ink-foreground/75">{text}</p>
             </li>
           ))}

@@ -21,20 +21,19 @@ export function Hero() {
           Monte Cristo · Arroyito · Envíos a todo el país
         </p>
 
-        <h1 className="rise max-w-3xl font-heading text-5xl font-black uppercase leading-[0.95] tracking-tight text-balance [animation-delay:80ms] md:text-7xl">
-          Maquinaria agrícola{' '}
-          <span className="inline-block bg-accent px-2 text-accent-foreground">de productor</span> a productor
+        <h1 className="rise max-w-3xl font-heading text-5xl font-bold leading-[1.02] tracking-tight text-balance [animation-delay:80ms] md:text-7xl">
+          Maquinaria agrícola, de productor a productor.
         </h1>
 
         <p className="rise max-w-xl text-lg leading-relaxed text-ink-foreground/85 text-pretty [animation-delay:160ms]">
           Sembradoras, palas cargadoras, neumáticos, tolvas y cabezales de marcas como Apache, Lonking, Pirelli y
-          Geronzi. Contanos qué necesitás y te pasamos precio.
+          Geronzi. Contanos qué necesitás y te asesoramos.
         </p>
 
         <div className="rise flex flex-col gap-3 [animation-delay:240ms] sm:flex-row">
           <a
             href="#cotizar"
-            className="inline-flex items-center justify-center rounded-md bg-accent px-6 py-4 font-heading text-base font-extrabold uppercase tracking-wide text-accent-foreground transition-opacity hover:opacity-90"
+            className="inline-flex items-center justify-center chamfer bg-accent px-6 py-4 font-heading text-base font-semibold text-accent-foreground transition-colors hover:bg-[#a90d26]"
           >
             Pedí tu cotización
           </a>
@@ -42,7 +41,7 @@ export function Hero() {
             href={whatsappLink('Hola Peyfa! Vengo de la web y quiero hacer una consulta.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-md border border-ink-foreground/40 px-6 py-4 font-heading text-base font-extrabold uppercase tracking-wide transition-colors hover:bg-ink-foreground/10"
+            className="inline-flex items-center justify-center gap-2 chamfer border border-ink-foreground/40 px-6 py-4 font-heading text-base font-semibold transition-colors hover:bg-ink-foreground/10"
           >
             <MessageCircle className="size-5" aria-hidden />
             Escribinos por WhatsApp

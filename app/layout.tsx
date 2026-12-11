@@ -1,11 +1,11 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Archivo, Inter } from 'next/font/google'
+import { Saira, Source_Sans_3 } from 'next/font/google'
 import { SITE } from '@/lib/site'
 import './globals.css'
 
-const archivo = Archivo({ subsets: ['latin'], weight: ['600', '800', '900'], variable: '--font-archivo' })
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const saira = Saira({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-saira' })
+const sourceSans = Source_Sans_3({ subsets: ['latin'], variable: '--font-source-sans' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -59,7 +59,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es-AR" className={`${archivo.variable} ${inter.variable} bg-background`}>
+    <html lang="es-AR" className={`${saira.variable} ${sourceSans.variable} bg-background`}>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
